@@ -7,6 +7,10 @@ cypress/screenshots/
 cypress/videos/
 cypress/reports/
 
+# Env files
+.env
+.env.standard
+
 # Logs
 npm-debug.log*
 yarn-debug.log*
