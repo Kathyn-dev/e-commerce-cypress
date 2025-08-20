@@ -7,20 +7,27 @@ This is an automation testing project using **Cypress**. The goal is to test fun
 ## 🔹 Project Structure
 
 cypress/
+
 ├─ e2e/ # Contains the test files
+
 ├─ support/
+
 │ ├─ pageObject/ # Page Object classes
+
 │ │ ├─ Login.js
+
 │ │ └─ index.js # Exports all classes
+
 │ └─ commands.js # Custom Cypress commands
+
 ├─ fixtures/ # Test data (optional)
+
 ├─ screenshots/ # Screenshots generated during tests
+
 ├─ videos/ # Videos generated during tests
+
 └─ reports/ # Mochawesome reports
 
-yaml
-Copiar
-Editar
 
 ---
 
